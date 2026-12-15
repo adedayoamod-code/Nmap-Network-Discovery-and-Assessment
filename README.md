@@ -23,14 +23,18 @@ Only scan systems you own or have explicit permission to assess. Confirm that ev
 | Host discovery | `sudo nmap -sn 172.20.10.0/28` | 3 hosts up: 172.20.10.1, 172.20.10.2, 172.20.10.4 |
 | TCP service detection | `sudo nmap -sV 172.20.10.1` | Ports 21/tcp, 53/tcp, and 62078/tcp reported open |
 
+## Terminal evidence
+
+The following is a recreated terminal-style summary made from the operator's pasted command output. It is **not an original screenshot or raw scan log**.
+
+![Recreated Nmap terminal evidence](nmap_terminal_evidence_recreated.png)
+
+For stronger portfolio evidence, add genuine screenshots captured directly from Kali and clearly label them as original terminal captures.
+
 ## Repository layout
 
 - `reports/nmap-assessment-report.md` — methodology, observations, limitations, and recommended follow-up.
-- `screenshots/` — add genuine screenshots of your own terminal output.
-
-## Evidence status
-
-Screenshots have not yet been uploaded. Capture the actual Kali terminal output and add it under `screenshots/`. Do not use example images as evidence.
+- `nmap_terminal_evidence_recreated.png` — recreated visual summary, not an original screenshot.
 
 ## Key limitations
 
@@ -44,6 +48,6 @@ Screenshots have not yet been uploaded. Capture the actual Kali terminal output 
 
 ## Next steps
 
-1. Capture and upload genuine screenshots.
+1. Capture genuine screenshots directly from Kali if possible.
 2. Verify the purpose of the detected services using the device's authorised administration interface or documentation.
 3. Update this report only with verified findings and evidence.
